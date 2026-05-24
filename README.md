@@ -1,4 +1,6 @@
 # Sensor Explorer
+**Auteur :** Zaynab Bellafrikh (4IIR-G2)  
+**Institution :** EMSI - École Marocaine des Sciences de l'Ingénieur
 
 Sensor Explorer est une application Android conçue pour explorer, visualiser et analyser les données provenant des différents capteurs matériels intégrés aux appareils mobiles. L'application offre une interface structurée pour la surveillance en temps réel de l'environnement physique et des mouvements de l'utilisateur.
 
@@ -48,6 +50,10 @@ Le projet suit une architecture modulaire basée sur des fragments pour une navi
 3.  Synchroniser les fichiers Gradle.
 4.  Compiler et déployer sur un appareil physique ou un émulateur.
 5.  Utiliser le menu latéral pour naviguer entre les différents modules d'exploration.
+
+
+https://github.com/user-attachments/assets/aa9df10a-08c9-41b8-90ab-4f9cff7f06b7
+
 
 ## Licence
 
